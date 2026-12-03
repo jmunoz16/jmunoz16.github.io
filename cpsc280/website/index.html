@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Carlos Muñoz | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar (same on both pages) ===== -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">JC<span class="highlight">Muñoz</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="projects.html">Projects &amp; Contact</a></li>
+          <li><button id="theme-btn" class="btn-outline" onclick="toggleTheme()">🌙 Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Section 1: About me (hero) ===== -->
+    <section id="about" class="card-section hero-section">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="highlight">Juan Carlos Muñoz</span></h1>
+        <p class="tagline">Computer Science Student · Future Football Data Analyst</p>
+        <div class="tags">
+          <span class="tag">📍 Madrid → Chicago</span>
+          <span class="tag">🎓 Junior at Dominican University</span>
+          <span class="tag">⚽ Student-athlete</span>
+        </div>
+        <p>
+          I'm 20 years old, born in Madrid and now studying in Chicago. I spent
+          9 years in the Atlético de Madrid academy before moving to the United
+          States. Football taught me how the game works from the inside; now I'm
+          studying Computer Science so I can understand it through data.
+        </p>
+        <p>
+          My goal is to work in football as a data analyst, analyzing matches
+          and scouting players for recruitment, and explaining what the numbers
+          say in a clear and simple way.
+        </p>
+        <a href="projects.html" class="btn-primary">See my projects</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Portrait of Juan Carlos Muñoz smiling, wearing a dark blazer">
+      </div>
+    </section>
+
+    <!-- ===== Section 2: My journey ===== -->
+    <section id="journey" class="card-section">
+      <h2>My Journey</h2>
+      <ul class="timeline">
+        <li>
+          <span class="timeline-label">9 years</span>
+          <div>
+            <h3>Atlético de Madrid Academy</h3>
+            <p>Trained and competed in the club's youth academy in Madrid, Spain.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-label">Years 1–2</span>
+          <div>
+            <h3>Trinity Christian College</h3>
+            <p>Moved to the U.S. and started my Computer Science degree while playing soccer.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-label">Now</span>
+          <div>
+            <h3>Dominican University</h3>
+            <p>Junior year in Computer Science and student-athlete on the soccer team.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-label">Next</span>
+          <div>
+            <h3>Football Data Analytics</h3>
+            <p>Hudl Statsbomb training, then hands-on experience with a club in Spain.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Section 3: Skills table ===== -->
+    <section id="skills" class="card-section">
+      <h2>Skills &amp; Experience</h2>
+      <p>The tools and abilities I'm building to become a football data analyst.</p>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+            <th>How I use it</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Football knowledge</td>
+            <td><span class="badge badge-high">Strong</span></td>
+            <td>9 years at Atlético de Madrid academy + college soccer</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td><span class="badge badge-mid">Learning</span></td>
+            <td>Data analysis and statistics</td>
+          </tr>
+          <tr>
+            <td>SQL</td>
+            <td><span class="badge badge-mid">Learning</span></td>
+            <td>Querying match and player data</td>
+          </tr>
+          <tr>
+            <td>C# &amp; Avalonia UI</td>
+            <td><span class="badge badge-mid">In class</span></td>
+            <td>JBM Fitness desktop app (CPSC 27501)</td>
+          </tr>
+          <tr>
+            <td>HTML, CSS &amp; JavaScript</td>
+            <td><span class="badge badge-mid">In class</span></td>
+            <td>This portfolio website (CPSC 280)</td>
+          </tr>
+          <tr>
+            <td>Communication</td>
+            <td><span class="badge badge-mid">Improving</span></td>
+            <td>Explaining data clearly to coaches and teammates</td>
+          </tr>
+          <tr>
+            <td>Languages</td>
+            <td><span class="badge badge-high">Bilingual</span></td>
+            <td>Spanish and English</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== Section 4: Beyond the code ===== -->
+    <section id="hobbies" class="card-section">
+      <h2>Beyond the Code</h2>
+      <ul class="hobby-list">
+        <li>⚽ Football</li>
+        <li>🎵 Music</li>
+        <li>🤝 Meeting new people</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Juan Carlos Muñoz · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

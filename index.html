@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Carlos Muñoz | Computer Science & Sports Analytics</title>
+  <meta name="description" content="Juan Carlos Muñoz, Computer Science student at Dominican University turning football data into decisions. Python, SQL, statistics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#home">JC Muñoz</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. HOME -->
+  <section id="home" class="hero">
+    <div class="wrap hero-inner">
+      <img class="headshot" src="headshot.jpg" alt="Headshot of Juan Carlos Muñoz" width="200" height="200">
+      <div>
+        <p class="eyebrow">Computer Science · Dominican University</p>
+        <h1>Juan Carlos Muñoz</h1>
+        <p class="headline">Computer Science Student | Turning Football Data into Better Decisions</p>
+        <div class="buttons">
+          <a class="btn primary" href="#work">See my work</a>
+          <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open my résumé (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about">
+    <div class="wrap narrow">
+      <h2>About</h2>
+      <p>I was born in Madrid and spent nine seasons in the Atlético de Madrid youth academy, from Prebenjamín to Cadete. Football taught me how the game works from the inside. Now I am a Computer Science junior at Dominican University, where I also play right wing-back for the men's soccer team, and I am learning to understand the game through data.</p>
+      <p>I build software in C#, HTML, CSS, and JavaScript, and my coursework in programming for data analytics, databases, and data visualization is giving me the Python and SQL foundations to work with match and player data. My Business minor helps me understand the club side: budgets, recruitment, and decisions. Scouting, match analysis, and player performance are questions numbers can help answer, as long as someone who knows the game asks the right ones.</p>
+      <p>I am looking for a <strong>football data analysis or sports analytics internship</strong> where I can help coaches and scouts by explaining what the numbers say in a clear, simple way.</p>
+      <ul class="facts">
+        <li><span>Based in</span>Chicago, IL</li>
+        <li><span>Languages</span>Spanish (native) · English (fluent)</li>
+        <li><span>Degree</span>B.S. Computer Science, Minor in Business</li>
+        <li><span>Graduating</span>May 2028</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. WORK -->
+  <section id="work" class="alt">
+    <div class="wrap">
+      <h2>Work</h2>
+      <p class="lead">Projects that show what I can do, not just what I say I can do.</p>
+
+      <div class="cards">
+        <!-- PROJECT 1 -->
+        <article class="card">
+          <img class="card-img" src="images/jbm-fitness.jpg" alt="Screenshot of the JBM Fitness desktop app showing a member list, a searchable list of logged workouts with calories and distance, and a form to log a new activity" width="900" height="761" loading="lazy">
+          <p class="course">CPSC 275 · Windows-Based Application Development</p>
+          <h3>JBM Fitness desktop app</h3>
+          <p><strong>What it is.</strong> A desktop app that lets a gym keep track of its members and their workouts.</p>
+          <p><strong>What I did.</strong> I built it in C# with Avalonia UI and the MVVM pattern: adding and editing members, logging activities by date, type, intensity, and minutes, calculating calories and distance, plus search, a "workouts only" filter, and log export.</p>
+          <p><strong>What it shows.</strong> Turning raw activity data into something a coach can search and filter, the same logic behind tracking player load and performance.</p>
+          <ul class="tags"><li>C#</li><li>Avalonia UI</li><li>MVVM</li><li>Data handling</li></ul>
+          <a class="btn small" href="images/jbm-fitness.jpg" target="_blank" rel="noopener">See the full app screenshot</a>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="card">
+          <img class="card-img" src="images/cpsc280-site.jpg" alt="Home page of my CPSC 280 portfolio website with my photo, a short introduction, and a See my projects button" width="900" height="570" loading="lazy">
+          <p class="course">CPSC 280 · Web Development I</p>
+          <h3>My first portfolio website</h3>
+          <p><strong>What it is.</strong> A two-page portfolio built with HTML, CSS, and JavaScript, the first version of my brand online.</p>
+          <p><strong>What I did.</strong> I gave the same prompt to Claude and Gemini, merged the best parts of each, and then added my own story, photo, projects, a phone layout, and a dark mode that stays on between pages.</p>
+          <p><strong>What it shows.</strong> Front-end development, accessibility (alt text, readable contrast), and using AI tools with judgment instead of copying them.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul>
+          <a class="btn small" href="cpsc280/website/index.html" target="_blank" rel="noopener">Visit my CPSC 280 website</a>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="card">
+          <img class="card-img" src="images/ai-comparison.jpg" alt="First page of my AI comparison report, showing the prompt I gave to both Claude and Gemini" width="900" height="570" loading="lazy">
+          <p class="course">CPSC 280 · Web Development I</p>
+          <h3>AI tool comparison report</h3>
+          <p><strong>What it is.</strong> A report comparing how Claude and Gemini handled the exact same website-building prompt.</p>
+          <p><strong>What I did.</strong> I tested both results against the assignment requirements, listed each one's strengths and weaknesses (missing images, low contrast, no phone layout), and documented which parts I kept and why.</p>
+          <p><strong>What it shows.</strong> Evaluating results against clear criteria and explaining them simply, which is exactly what a match analyst does with data.</p>
+          <ul class="tags"><li>Analysis</li><li>Evaluation</li><li>Technical writing</li></ul>
+          <a class="btn small" href="cpsc280/ai-comparison.html" target="_blank" rel="noopener">Read my AI comparison report</a>
+        </article>
+      </div>
+
+      <div class="next">
+        <p class="course">Coming next</p>
+        <p><strong>Football data analysis in Python.</strong> Shots, passes, and expected goals (xG) from real match data, turned into simple scouting profiles and charts a coach can read in ten seconds. Alongside it, I plan to complete the Hudl StatsBomb courses in football analytics and scouting.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPTIONAL: SKILLS -->
+  <section id="skills">
+    <div class="wrap narrow">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><strong>C# and Avalonia UI</strong><span>Desktop app development (see JBM Fitness)</span></li>
+        <li><strong>HTML, CSS, JavaScript</strong><span>Responsive websites (see my CPSC 280 portfolio)</span></li>
+        <li><strong>Python and SQL</strong><span>Programming for Data Analytics and Databases coursework</span></li>
+        <li><strong>Data visualization</strong><span>Design principles for clear charts (DATA 140)</span></li>
+        <li><strong>Sports analytics</strong><span>My goal: data for match analysis and scouting</span></li>
+        <li><strong>Football tactics</strong><span>Learned from top-level coaches in Spain since I was a kid</span></li>
+        <li><strong>Teamwork and leadership</strong><span>Built in locker rooms, not just classrooms</span></li>
+        <li><strong>Bilingual</strong><span>Spanish (native) and English (fluent)</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OPTIONAL: INTERESTS -->
+  <section id="interests" class="alt">
+    <div class="wrap narrow">
+      <h2>Beyond the code</h2>
+      <p>Football comes first, but in my free time I like listening to music and watching other sports, especially tennis and basketball.</p>
+      <p>Over the last few years I have also caught the travel bug. In the past two years I have visited Puerto Rico, New York, Miami, Colombia, Chile, Argentina, Mexico, and Malta, and every trip teaches me something new about people and how they live.</p>
+    </div>
+  </section>
+
+  <!-- 4. RÉSUMÉ -->
+  <section id="resume">
+    <div class="wrap narrow">
+      <h2>Résumé</h2>
+      <p>The same version I use on Hire Dominican and LinkedIn.</p>
+      <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">Open my résumé (PDF)</a>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap narrow">
+      <h2>Contact</h2>
+      <p>Working on a sports analytics or data project, or hiring an intern? I would like to hear from you.</p>
+      <ul class="contact">
+        <li><span>Email</span><a href="mailto:carmugar06@gmail.com">carmugar06@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jcarlos-mg/" target="_blank" rel="noopener">My LinkedIn profile</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Juan Carlos Muñoz · Chicago, IL</div>
+</footer>
+
+</body>
+</html>

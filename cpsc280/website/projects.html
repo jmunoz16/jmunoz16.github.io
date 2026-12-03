@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &amp; Contact | Juan Carlos Muñoz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar (same on both pages) ===== -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">JC<span class="highlight">Muñoz</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active">Projects &amp; Contact</a></li>
+          <li><button id="theme-btn" class="btn-outline" onclick="toggleTheme()">🌙 Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Section 1: Projects ===== -->
+    <section id="projects" class="card-section">
+      <h1>My <span class="highlight">Projects</span></h1>
+      <p class="tagline">What I'm building while I learn.</p>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+          <img src="images/jbm-fitness.jpg" alt="Screenshot of the JBM Fitness app showing members, a list of logged activities, and a form to log a new activity">
+          <h3>JBM Fitness</h3>
+          <p>A desktop app to track members' workouts, built for CPSC 27501.</p>
+          <button class="btn-primary" onclick="toggleDetails('details-1', this)">Show details</button>
+          <div id="details-1" class="project-details">
+            <ul>
+              <li>Add and edit members</li>
+              <li>Log activities by date, type, intensity, and minutes</li>
+              <li>Shows calories and distance for each activity</li>
+              <li>Search, "workouts only" filter, and export log</li>
+              <li><strong>Tools:</strong> C#, Avalonia UI, MVVM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/portfolio-site.svg" alt="Simple drawing of this portfolio website in a browser window">
+          <h3>This Portfolio</h3>
+          <p>A 2-page website built for CPSC 280 with the help of two AI tools.</p>
+          <button class="btn-primary" onclick="toggleDetails('details-2', this)">Show details</button>
+          <div id="details-2" class="project-details">
+            <ul>
+              <li>Same prompt given to Claude and Gemini</li>
+              <li>Compared both results, then merged the best parts</li>
+              <li>Dark mode that is remembered between pages</li>
+              <li><strong>Tools:</strong> HTML, CSS, JavaScript</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/football-analytics.svg" alt="Football pitch diagram with dots showing where shots were taken">
+          <h3>Football Data Analysis <span class="tag tag-small">Coming next</span></h3>
+          <p>My next project: analyzing real match data like an analyst at a club.</p>
+          <button class="btn-primary" onclick="toggleDetails('details-3', this)">Show details</button>
+          <div id="details-3" class="project-details">
+            <ul>
+              <li>Study shots, passes, and expected goals (xG)</li>
+              <li>Build simple player profiles for scouting</li>
+              <li>Turn the results into clear charts for coaches</li>
+              <li><strong>Tools:</strong> Python, SQL</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Section 2: Goals ===== -->
+    <section id="goals" class="card-section">
+      <h2>What's Next</h2>
+      <ul class="goal-list">
+        <li><strong>After this semester:</strong> complete the Hudl Statsbomb football analytics courses:
+          <ul class="course-list">
+            <li>Introduction to Football Analytics</li>
+            <li>Analysing Football Using Video</li>
+            <li>Modern Scouting and Data-Driven Recruitment</li>
+          </ul>
+        </li>
+        <li><strong>Practice:</strong> work with a club I know in Spain to apply what I learn and gain real experience.</li>
+        <li><strong>Keep learning:</strong> Python, SQL, statistics, and how to explain data simply.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Section 3: Contact ===== -->
+    <section id="contact" class="card-section">
+      <h2>Get in Touch</h2>
+      <p>
+        Interested in football data, scouting, or a project together? Email me at
+        <a href="mailto:carmugar06@gmail.com" class="text-link">carmugar06@gmail.com</a>
+        or find me on
+        <a href="https://www.linkedin.com/in/jcarlos-mg/" class="text-link" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+
+      <form id="contact-form" class="contact-form" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send message</button>
+        <p id="form-feedback" class="feedback-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Juan Carlos Muñoz · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

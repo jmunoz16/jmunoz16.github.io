@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Comparison Table | CPSC 280 Final Project</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      background-color: #eef2f6;
+      color: #0f172a;
+    }
+    header {
+      background-color: #0f2747;
+      color: #ffffff;
+      padding: 28px 20px;
+    }
+    header p { margin: 4px 0 0; color: #cbd5e1; }
+    h1 { margin: 0; font-size: 1.9rem; }
+    h2 { color: #15803d; margin-top: 0; }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; }
+    section {
+      background-color: #ffffff;
+      border: 1px solid #d5dde8;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+    pre {
+      white-space: pre-wrap;
+      background-color: #f6f8fb;
+      border: 1px solid #d5dde8;
+      border-left: 4px solid #15803d;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      margin: 0;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background-color: #0f2747; color: #ffffff; }
+    td.tool { font-weight: bold; white-space: nowrap; }
+    td.prompt { font-size: 0.85rem; color: #334155; width: 28%; }
+    td ul { margin: 0; padding-left: 18px; }
+    td li { margin-bottom: 6px; }
+    .label { font-weight: bold; display: block; margin: 10px 0 4px; }
+    .label:first-child { margin-top: 0; }
+    .good { color: #166534; }
+    .bad { color: #9a3412; }
+    .check td:first-child { white-space: nowrap; }
+    a { color: #15803d; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CPSC 280 Final Project – Option 2: AI Comparison</h1>
+    <p>Juan Carlos Muñoz · Dominican University · Fall 2026</p>
+    <p>AI tools used: <strong>Claude</strong> (Anthropic) and <strong>Gemini</strong> (Google)</p>
+  </header>
+
+  <main>
+
+    <!-- ===== The prompt ===== -->
+    <section>
+      <h2>1. The Prompt</h2>
+      <p>I gave the <strong>same prompt</strong> to both AI tools, so the differences
+      in the results come from the AI and not from my instructions.</p>
+<pre>Build a 2-page personal portfolio website (`index.html` and `projects.html`) using separated HTML, CSS (`css/style.css`), and JavaScript (`js/script.js`) files.
+
+* HTML requirements: Use semantic `div`, `span`, `p`, `h1`, `h2`, `h3`, `img` (with alt text), `ul`, `li`, a `table` for skills/experience, and a contact `form`. Include working navigation links between both pages and organize each page into at least two clear sections.
+* CSS requirements: Write at least 15 CSS rules using class and element selectors. Include custom `color`, `font-size`, `background-color`, `padding`, `margin`, and `:hover` effects on navigation links and buttons. Ensure readable color contrast.
+* JavaScript requirements: Add at least one interactive feature using an `onclick` event (for example, a button that toggles dark/light mode or shows/hides extra project details).</pre>
+    </section>
+
+    <!-- ===== Comparison table ===== -->
+    <section>
+      <h2>2. AI Comparison Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>AI Tool</th>
+            <th>Prompt Used</th>
+            <th>Features / Differences / Comments</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tool">Claude</td>
+            <td class="prompt">The same prompt shown in section 1: a 2-page portfolio (index.html + projects.html) with separate CSS and JS files; div, span, p, h1–h3, img with alt, ul/li, table, form; 15+ CSS rules with color, font-size, background-color, padding, margin and :hover; one onclick interaction.</td>
+            <td>
+              <span class="label">Features</span>
+              <ul>
+                <li><strong>Home:</strong> hero section with a profile image, skills table with colored level badges (span), and a contact form.</li>
+                <li><strong>Projects:</strong> 3 project cards in a grid, each with an image, a "Show details" button and a hidden list; plus a "What I'm learning next" list.</li>
+                <li>Created its own image files (an SVG avatar and 3 project previews) in <code>images/</code>, all with alt text.</li>
+                <li>CSS: over 40 rules. Colors are stored in CSS variables, and dark mode just swaps the variables. Hover effects on nav links, buttons, cards and table rows. Includes a media query for phones.</li>
+                <li>JavaScript: dark/light toggle (onclick) that is <strong>saved with localStorage</strong>, so it stays on when you change pages; show/hide details with <code>classList.toggle</code>; contact form thank-you message.</li>
+              </ul>
+              <span class="label good">Strengths</span>
+              <ul>
+                <li>Met every requirement, including the image requirement, with files that work without anything extra.</li>
+                <li>Code has many comments that explain what each part does.</li>
+              </ul>
+              <span class="label bad">Weaknesses</span>
+              <ul>
+                <li>Used placeholder text ("Your Name") and generic content.</li>
+                <li>In its first version, dark-mode buttons had low contrast (white text on light blue) and had to be fixed.</li>
+                <li>Longer files: more code to read and understand.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td class="tool">Gemini</td>
+            <td class="prompt">The same prompt shown in section 1 (identical text, copied and pasted).</td>
+            <td>
+              <span class="label">Features</span>
+              <ul>
+                <li>Invented a person ("Alex Rivera") with C#/Avalonia and sports-analytics projects, which was close to my real profile.</li>
+                <li><strong>Home:</strong> hero section + skills table. <strong>Page 2:</strong> 2 projects + the contact form (nav link named "Projects &amp; Contact").</li>
+                <li>CSS: about 30 rules, <strong>numbered with comments</strong> ("Rule 1"… "Rule 22"), so it is easy to show it meets the 15-rule minimum. Card-style sections with shadows, a dark navbar, and project cards with a colored left border.</li>
+                <li>Dark mode by overriding specific selectors (<code>body.dark-mode .card-section</code>, etc.).</li>
+                <li>JavaScript: the same 3 features (theme toggle, show/hide details, form message), using <code>style.display</code> and a template literal.</li>
+              </ul>
+              <span class="label good">Strengths</span>
+              <ul>
+                <li>Shorter, simpler code that is quick to read.</li>
+                <li>Clean, modern card layout.</li>
+              </ul>
+              <span class="label bad">Weaknesses</span>
+              <ul>
+                <li><strong>No real image:</strong> it pointed to <code>images/profile.jpg</code>, which was not provided, so the page showed a placeholder that only says "Profile Photo". Projects had no images.</li>
+                <li>Dark mode turns off when you go to the other page.</li>
+                <li>Buttons and the text area did not use the page font.</li>
+                <li>Blue headings on the dark cards have lower contrast, and there is no layout for phones (no media query).</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== What went into the final site ===== -->
+    <section>
+      <h2>3. Final Website: What I Kept From Each Tool</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>From Claude</th>
+            <th>From Gemini</th>
+            <th>Added by me</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <ul>
+                <li>CSS variables for colors + dark mode</li>
+                <li>Dark mode saved between pages (localStorage)</li>
+                <li>Real images with alt text</li>
+                <li>Skill level badges</li>
+                <li>Project grid with images</li>
+                <li>Media query for phones</li>
+                <li>Buttons and form use the page font</li>
+              </ul>
+            </td>
+            <td>
+              <ul>
+                <li>Card sections with shadows</li>
+                <li>Dark navy navbar</li>
+                <li>Page structure: Home = about + skills; Page 2 = projects + contact</li>
+                <li>"Projects &amp; Contact" nav name</li>
+                <li>Numbered CSS rule comments</li>
+                <li>Colored border on project cards</li>
+              </ul>
+            </td>
+            <td>
+              <ul>
+                <li>My real story, photo and contact info</li>
+                <li>"My Journey" timeline</li>
+                <li>JBM Fitness project with a screenshot of my app</li>
+                <li>My goals: Hudl Statsbomb courses and experience with a club in Spain</li>
+                <li>Green and navy football theme</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== Requirement checklist ===== -->
+    <section>
+      <h2>4. Requirement Checklist (Final Website)</h2>
+      <table class="check">
+        <thead>
+          <tr><th>Requirement</th><th>Where it is met</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2 HTML pages</td><td><code>index.html</code> and <code>projects.html</code>, with working navigation links on both</td></tr>
+          <tr><td>5+ HTML tags</td><td>div, span, p, h1, h2, h3, img, ul, li, table, form, input, textarea, button, label, nav, section, a</td></tr>
+          <tr><td>Image, list, heading</td><td>4 images (all with alt text), several lists (timeline, hobbies, project details, goals), h1–h3</td></tr>
+          <tr><td>15+ CSS rules</td><td>60+ rules in <code>css/style.css</code>, grouped and numbered (Rule 1 – Rule 29): font sizes, colors, backgrounds, sections, hover effects</td></tr>
+          <tr><td>2+ sections per page</td><td>Home: About, Journey, Skills, Beyond the Code. Projects: Projects, What's Next, Contact</td></tr>
+          <tr><td>JavaScript interaction</td><td>onclick dark/light mode toggle, onclick show/hide project details, contact form message</td></tr>
+          <tr><td>Accessibility</td><td>Alt text on every image, headings in order (h1 → h2 → h3), readable contrast in light and dark mode</td></tr>
+          <tr><td>File organization</td><td><code>index.html</code>, <code>projects.html</code>, <code>css/style.css</code>, <code>js/script.js</code>, <code>images/</code></td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:16px">Open the final website: <a href="website/index.html">website/index.html</a></p>
+    </section>
+
+  </main>
+</body>
+</html>
